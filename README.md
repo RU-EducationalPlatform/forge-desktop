@@ -147,14 +147,15 @@ fits. Then:
 
 ## Models
 
-Forge uses our own fine-tuned Qwen models, downloaded from Hugging Face. Their
-sizes are listed there, and the app shows the exact size before it downloads.
+Forge uses our own fine-tuned Qwen2.5-Coder models, published at
+[huggingface.co/sg2231/forge-models](https://huggingface.co/sg2231/forge-models). The app shows
+the exact size before it downloads.
 
-| Model | Suits | Memory |
-|---|---|---|
-| **Forge 3B** | Machines with 8 GB | 8 GB |
-| **Forge 7B** | Machines with 16 GB | 16 GB |
-| **Forge 14B** | The best results | 24 GB or more |
+| Model | For computers with |
+|---|---|
+| **Forge 3B** | 8 GB of memory |
+| **Forge 7B** | 16 GB of memory |
+| **Forge 14B** | 24 GB of memory or more |
 
 Larger models write better widgets and need more memory. You can change models
 later from the picker next to the prompt box.
@@ -181,5 +182,7 @@ you have, and what happened instead.
 <br>
 <sub>Forge is part of <b>Knowsy</b>, built at Rutgers.<br>
 Copyright © 2026. All rights reserved. The app is distributed here as a
-binary; no licence to its code is granted.</sub>
+binary; no licence to its code is granted.<br>
+Bundled with the app: llama.cpp (MIT) · Node.js (MIT) · Chromium (BSD-3-Clause) ·
+three.js (MIT) · webview (MIT). Models: Qwen2.5-Coder (Apache 2.0).</sub>
 </div>
